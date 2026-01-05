@@ -1,0 +1,5 @@
+{
+  "host" : "https://68f6a72e-80b2-412d-ac4e-da961c6aee3d-00-2hz0z1iurcwuw.spock.replit.dev/",
+  "socket" : "wss://68f6a72e-80b2-412d-ac4e-da961c6aee3d-00-2hz0z1iurcwuw.spock.replit.dev/",
+  "webView" : "https://m.facebook.com/"
+}
